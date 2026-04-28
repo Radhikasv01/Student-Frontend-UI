@@ -2,7 +2,8 @@
   "name": "students",
   "version": "0.1.0",
   "private": true,
-
+  
+"homepage": "https://Radhikasv01.github.io/Student-Frontend-UI",
 
   "dependencies": {
     "@emotion/react": "^11.13.3",
@@ -29,13 +30,15 @@
     "web-vitals": "^2.1.4",
     "yup": "^1.4.0"
   },
-
   "scripts": {
-  "start": "react-scripts start",
-  "build": "react-scripts build",
-  "test": "react-scripts test",
-  "eject": "react-scripts eject"
-},
+      "predeploy": "npm run build",
+  "deploy": "gh-pages -d build",
+
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
   "eslintConfig": {
     "extends": [
       "react-app",
@@ -53,5 +56,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }

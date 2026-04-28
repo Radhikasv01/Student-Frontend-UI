@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const axiosInstance = axios.create({
-  baseURL: 'https://localhost:7005/api/', // Replace with your base URL
+  baseURL: 'https://student-api-7n6y.onrender.com/api', // Replace with your base URL
 });
 
 export default axiosInstance;
